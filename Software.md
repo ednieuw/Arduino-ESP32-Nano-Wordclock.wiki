@@ -16,3 +16,12 @@ Or consider a [single language clock](https://github.com/ednieuw/Woordklok-witte
 
 The libraries.zip contains the necessary libraries to compile the software. Extract them into your libraries folder.<br>
 Then, download the program folder and compile it for the Arduino Nano ESP32.<br>
+
+# How to compile: 
+Install Arduino Nano ESP32 boards<br>
+Board: Arduino Nano ESP32<br>
+Partition Scheme: With FAT<br>
+<strong> Pin Numbering: By GPIO number (legacy)  !! change this </strong><br>
+The LEDs will not turn on when you use the "Arduino default pin settings" due to a bug in the Adafruit Neopixel library
+
+![SerialOutputs](https://github.com/ednieuw/Arduino-ESP32-Nano-Wordclock/assets/12166816/6b1e48c3-783a-4b4e-bc32-eaa1fe344297)
