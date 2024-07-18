@@ -39,6 +39,9 @@ For the Arduino macro numbering (D1, D2, ..., D13 for digital pins and A0, A1, .
 
 For my clocks, I utilize a PCB designed with Fritzing software, which is user-friendly and capable of exporting Gerber files for PCB manufacturing companies. Orders can also be placed directly through the Fritzing app.
 
+![NanoESP32-V01-3D](https://github.com/user-attachments/assets/6c9d7328-6807-40c3-92ff-b52cee6ac59c)<br>
+[Nano ESP32 PCB for word clock  et cetera](https://github.com/ednieuw/NanoESP32PCB)
+
 The PCB accommodates connections to a rotary encoder, a DS3231 RTC module or another I2C device, a DCF77 receiver module or any pulse-receiving device, and an LDR for measuring light intensity to adjust the LED strip's brightness.
 
 The SK6812 RGBW LED strip operates on 5V, while the data signal from the Nano is 3.3V.
